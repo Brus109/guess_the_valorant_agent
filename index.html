@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Guess the valorant agent</title>
+</head>
+<body>
+    <header class="title">
+        <div class="header">
+            <img src="assets\Valorant_logo.png" alt="valorant">
+            <h1>Guess the Valorant agent</h1>
+        </div>
+        <hr class="divider">
+    </header>
+    <div class="main-content">
+        <div class="secret" id="secret">
+            <div class="agent-display">
+                <img id="agentImage" src="" alt="">
+                <div class="name" id="agentName"></div>
+            </div>
+
+            <div class="controls">
+                <button id="randomBtn">Random Agent</button>
+                <button id="chooseBtn">Choose Your Agent</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+
+            <div id="agentPopup" class="popup hidden">
+                <div class="popup-content">
+                    <span id="closePopup" class="close">&times;</span>
+                    <h3>Choose your agent</h3>
+                    <ul id="agentList"></ul>
+                </div>
+            </div>
+        </div>
+        <div class="catalog" id="catalog"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
